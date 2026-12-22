@@ -30,6 +30,10 @@ For a screen, page or email, the questions are asked once, in mikedesign's joint
 - The **string inventory**: every piece of text the surface needs, one line each, with the job it
   does. Run the deletion test on it before drafting anything (see section 5).
 
+Customer-facing words are the owner's. Build with your best draft, without stopping to ask about
+wording. In the message that asks to release, list every new or changed line in one list. On a new
+direction, the claim the page makes is still part of the interview.
+
 A subject line, preheader and sender name are part of the inventory for an email, and are decided
 first, because for most readers they are the whole email.
 
