@@ -1,7 +1,7 @@
 ---
 name: mikecopy
 description: Use for any writing meant for a reader. Product and marketing copy (interface strings, landing pages, store listings, transactional and lifecycle email, push), long-form and SEO writing (blog posts, guides, articles, changelogs), personal and business writing in the owner's own voice (emails, LinkedIn posts, pitches, bios, announcements), and creative writing (fiction, scripts, poetry, speeches, invitations and event wording). Handles tone and style on request, from formal to playful, and keeps a saved voice per brand. Also use when text sounds generic, templated or AI-generated and needs to sound like a person, or when asked to humanize, edit, tighten or cut a draft. In product work it takes part in mikedesign's single joint interview with the layout, and deletes every string that does not earn its place.
-version: 1.1.0
+version: 1.2.0
 user-invocable: true
 argument-hint: "[product|longform|personal|creative] [what to write or edit]"
 license: MIT
